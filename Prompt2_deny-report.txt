@@ -1,0 +1,926 @@
+2025-09-02 12:33:21 [WARN] unable to find a config path, falling back to default config
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aho-corasick-1.1.3/Cargo.toml:35:12
+   │
+35 │ license = "Unlicense OR MIT"
+   │            ━━━━━━━━━────━━━
+   │            │            │
+   │            │            rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ Unlicense - The Unlicense:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ aho-corasick v1.1.3
+     ├── regex v1.10.6
+     │   └── choose v1.3.7
+     └── regex-automata v0.4.7
+         └── regex v1.10.6 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ansi_term-0.12.1/Cargo.toml:21:12
+   │
+21 │ license = "MIT"
+   │            ━━━
+   │            │
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ ansi_term v0.12.1
+     └── clap v2.34.0
+         └── structopt v0.3.26
+             └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/atty-0.2.14/Cargo.toml:23:12
+   │
+23 │ license = "MIT"
+   │            ━━━
+   │            │
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ atty v0.2.14
+     └── clap v2.34.0
+         └── structopt v0.3.26
+             └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/backslash-0.2.0/Cargo.toml:22:12
+   │
+22 │ license = "GPL-3.0-or-later"
+   │            ━━━━━━━━━━━━━━━━
+   │            │
+   │            rejected: license is not explicitly allowed
+   │
+   ├ GPL-3.0-or-later - GNU General Public License v3.0 or later:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├   - Copyleft
+   ├ backslash v0.2.0
+     └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-1.3.2/Cargo.toml:25:12
+   │
+25 │ license = "MIT/Apache-2.0"
+   │            ━━━─━━━━━━━━━━
+   │            │   │
+   │            │   rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ bitflags v1.3.2
+     └── clap v2.34.0
+         └── structopt v0.3.26
+             └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+  ┌─ /home/cbq2kor/Desktop/temp/Turing/Prompt2/choose/Cargo.toml:6:12
+  │
+6 │ license = "GPL-3.0-or-later"
+  │            ━━━━━━━━━━━━━━━━
+  │            │
+  │            rejected: license is not explicitly allowed
+  │
+  ├ GPL-3.0-or-later - GNU General Public License v3.0 or later:
+  ├   - OSI approved
+  ├   - FSF Free/Libre
+  ├   - Copyleft
+  ├ choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap-2.34.0/Cargo.toml:25:12
+   │
+25 │ license = "MIT"
+   │            ━━━
+   │            │
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ clap v2.34.0
+     └── structopt v0.3.26
+         └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crossbeam-channel-0.5.15/Cargo.toml:38:12
+   │
+38 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ crossbeam-channel v0.5.15
+     └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crossbeam-deque-0.8.6/Cargo.toml:37:12
+   │
+37 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ crossbeam-deque v0.8.6
+     └── rayon-core v1.13.0
+         └── rayon v1.11.0
+             └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crossbeam-epoch-0.9.18/Cargo.toml:31:12
+   │
+31 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ crossbeam-epoch v0.9.18
+     └── crossbeam-deque v0.8.6
+         └── rayon-core v1.13.0
+             └── rayon v1.11.0
+                 └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crossbeam-utils-0.8.21/Cargo.toml:38:12
+   │
+38 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ crossbeam-utils v0.8.21
+     ├── crossbeam-channel v0.5.15
+     │   └── choose v1.3.7
+     ├── crossbeam-deque v0.8.6
+     │   └── rayon-core v1.13.0
+     │       └── rayon v1.11.0
+     │           └── choose v1.3.7 (*)
+     ├── crossbeam-epoch v0.9.18
+     │   └── crossbeam-deque v0.8.6 (*)
+     └── rayon-core v1.13.0 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/either-1.15.0/Cargo.toml:37:12
+   │
+37 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ either v1.15.0
+     └── rayon v1.11.0
+         └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/heck-0.3.3/Cargo.toml:24:12
+   │
+24 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ heck v0.3.3
+     └── structopt-derive v0.4.18
+         └── structopt v0.3.26
+             └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hermit-abi-0.1.19/Cargo.toml:23:12
+   │
+23 │ license = "MIT/Apache-2.0"
+   │            ━━━─━━━━━━━━━━
+   │            │   │
+   │            │   rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ hermit-abi v0.1.19
+     └── atty v0.2.14
+         └── clap v2.34.0
+             └── structopt v0.3.26
+                 └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lazy_static-1.5.0/Cargo.toml:30:12
+   │
+30 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ lazy_static v1.5.0
+     ├── choose v1.3.7
+     └── structopt v0.3.26
+         └── choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.158/Cargo.toml:45:12
+   │
+45 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ libc v0.2.158
+     ├── atty v0.2.14
+     │   └── clap v2.34.0
+     │       └── structopt v0.3.26
+     │           └── choose v1.3.7
+     └── hermit-abi v0.1.19
+         └── atty v0.2.14 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/memchr-2.7.4/Cargo.toml:47:12
+   │
+47 │ license = "Unlicense OR MIT"
+   │            ━━━━━━━━━────━━━
+   │            │            │
+   │            │            rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ Unlicense - The Unlicense:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ memchr v2.7.4
+     ├── aho-corasick v1.1.3
+     │   ├── regex v1.10.6
+     │   │   └── choose v1.3.7
+     │   └── regex-automata v0.4.7
+     │       └── regex v1.10.6 (*)
+     ├── regex v1.10.6 (*)
+     └── regex-automata v0.4.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/proc-macro-error-1.0.4/Cargo.toml:23:12
+   │
+23 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ proc-macro-error v1.0.4
+     └── structopt-derive v0.4.18
+         └── structopt v0.3.26
+             └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/proc-macro-error-attr-1.0.4/Cargo.toml:20:12
+   │
+20 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ proc-macro-error-attr v1.0.4
+     └── proc-macro-error v1.0.4
+         └── structopt-derive v0.4.18
+             └── structopt v0.3.26
+                 └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/proc-macro2-1.0.86/Cargo.toml:34:12
+   │
+34 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ proc-macro2 v1.0.86
+     ├── proc-macro-error v1.0.4
+     │   └── structopt-derive v0.4.18
+     │       └── structopt v0.3.26
+     │           └── choose v1.3.7
+     ├── proc-macro-error-attr v1.0.4
+     │   └── proc-macro-error v1.0.4 (*)
+     ├── quote v1.0.37
+     │   ├── proc-macro-error v1.0.4 (*)
+     │   ├── proc-macro-error-attr v1.0.4 (*)
+     │   ├── structopt-derive v0.4.18 (*)
+     │   └── syn v1.0.109
+     │       ├── proc-macro-error v1.0.4 (*)
+     │       └── structopt-derive v0.4.18 (*)
+     ├── structopt-derive v0.4.18 (*)
+     └── syn v1.0.109 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/quote-1.0.37/Cargo.toml:31:12
+   │
+31 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ quote v1.0.37
+     ├── proc-macro-error v1.0.4
+     │   └── structopt-derive v0.4.18
+     │       └── structopt v0.3.26
+     │           └── choose v1.3.7
+     ├── proc-macro-error-attr v1.0.4
+     │   └── proc-macro-error v1.0.4 (*)
+     ├── structopt-derive v0.4.18 (*)
+     └── syn v1.0.109
+         ├── proc-macro-error v1.0.4 (*)
+         └── structopt-derive v0.4.18 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rayon-1.11.0/Cargo.toml:38:12
+   │
+38 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ rayon v1.11.0
+     └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rayon-core-1.13.0/Cargo.toml:35:12
+   │
+35 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ rayon-core v1.13.0
+     └── rayon v1.11.0
+         └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.10.6/Cargo.toml:38:12
+   │
+38 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ regex v1.10.6
+     └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-automata-0.4.7/Cargo.toml:37:12
+   │
+37 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ regex-automata v0.4.7
+     └── regex v1.10.6
+         └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.8.4/Cargo.toml:29:12
+   │
+29 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ regex-syntax v0.8.4
+     ├── regex v1.10.6
+     │   └── choose v1.3.7
+     └── regex-automata v0.4.7
+         └── regex v1.10.6 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/strsim-0.8.0/Cargo.toml:22:12
+   │
+22 │ license = "MIT"
+   │            ━━━
+   │            │
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ strsim v0.8.0
+     └── clap v2.34.0
+         └── structopt v0.3.26
+             └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/structopt-0.3.26/Cargo.toml:22:12
+   │
+22 │ license = "Apache-2.0 OR MIT"
+   │            ━━━━━━━━━━────━━━
+   │            │             │
+   │            │             rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ structopt v0.3.26
+     └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/structopt-derive-0.4.18/Cargo.toml:21:12
+   │
+21 │ license = "Apache-2.0/MIT"
+   │            ━━━━━━━━━━─━━━
+   │            │          │
+   │            │          rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ structopt-derive v0.4.18
+     └── structopt v0.3.26
+         └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/syn-1.0.109/Cargo.toml:39:12
+   │
+39 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ syn v1.0.109
+     ├── proc-macro-error v1.0.4
+     │   └── structopt-derive v0.4.18
+     │       └── structopt v0.3.26
+     │           └── choose v1.3.7
+     └── structopt-derive v0.4.18 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/textwrap-0.11.0/Cargo.toml:23:12
+   │
+23 │ license = "MIT"
+   │            ━━━
+   │            │
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ textwrap v0.11.0
+     └── clap v2.34.0
+         └── structopt v0.3.26
+             └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.13/Cargo.toml:35:13
+   │
+35 │ license = "(MIT OR Apache-2.0) AND Unicode-DFS-2016"
+   │            ─━━━────━━━━━━━━━━──────━━━━━━━━━━━━━━━━
+   │             │      │               │
+   │             │      │               rejected: license is not explicitly allowed
+   │             │      rejected: license is not explicitly allowed
+   │             rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Unicode-DFS-2016 - Unicode License Agreement - Data Files and Software (2016):
+   ├   - OSI approved
+   ├ unicode-ident v1.0.13
+     ├── proc-macro2 v1.0.86
+     │   ├── proc-macro-error v1.0.4
+     │   │   └── structopt-derive v0.4.18
+     │   │       └── structopt v0.3.26
+     │   │           └── choose v1.3.7
+     │   ├── proc-macro-error-attr v1.0.4
+     │   │   └── proc-macro-error v1.0.4 (*)
+     │   ├── quote v1.0.37
+     │   │   ├── proc-macro-error v1.0.4 (*)
+     │   │   ├── proc-macro-error-attr v1.0.4 (*)
+     │   │   ├── structopt-derive v0.4.18 (*)
+     │   │   └── syn v1.0.109
+     │   │       ├── proc-macro-error v1.0.4 (*)
+     │   │       └── structopt-derive v0.4.18 (*)
+     │   ├── structopt-derive v0.4.18 (*)
+     │   └── syn v1.0.109 (*)
+     └── syn v1.0.109 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-segmentation-1.12.0/Cargo.toml:44:12
+   │
+44 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ unicode-segmentation v1.12.0
+     └── heck v0.3.3
+         └── structopt-derive v0.4.18
+             └── structopt v0.3.26
+                 └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-width-0.1.14/Cargo.toml:43:12
+   │
+43 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ unicode-width v0.1.14
+     ├── clap v2.34.0
+     │   └── structopt v0.3.26
+     │       └── choose v1.3.7
+     └── textwrap v0.11.0
+         └── clap v2.34.0 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/vec_map-0.8.2/Cargo.toml:23:12
+   │
+23 │ license = "MIT/Apache-2.0"
+   │            ━━━─━━━━━━━━━━
+   │            │   │
+   │            │   rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ vec_map v0.8.2
+     └── clap v2.34.0
+         └── structopt v0.3.26
+             └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/version_check-0.9.5/Cargo.toml:31:12
+   │
+31 │ license = "MIT/Apache-2.0"
+   │            ━━━─━━━━━━━━━━
+   │            │   │
+   │            │   rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ version_check v0.9.5
+     ├── (build) proc-macro-error v1.0.4
+     │   └── structopt-derive v0.4.18
+     │       └── structopt v0.3.26
+     │           └── choose v1.3.7
+     └── (build) proc-macro-error-attr v1.0.4
+         └── proc-macro-error v1.0.4 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/winapi-0.3.9/Cargo.toml:24:12
+   │
+24 │ license = "MIT/Apache-2.0"
+   │            ━━━─━━━━━━━━━━
+   │            │   │
+   │            │   rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ winapi v0.3.9
+     ├── ansi_term v0.12.1
+     │   └── clap v2.34.0
+     │       └── structopt v0.3.26
+     │           └── choose v1.3.7
+     └── atty v0.2.14
+         └── clap v2.34.0 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/winapi-i686-pc-windows-gnu-0.4.0/Cargo.toml:21:12
+   │
+21 │ license = "MIT/Apache-2.0"
+   │            ━━━─━━━━━━━━━━
+   │            │   │
+   │            │   rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ winapi-i686-pc-windows-gnu v0.4.0
+     └── winapi v0.3.9
+         ├── ansi_term v0.12.1
+         │   └── clap v2.34.0
+         │       └── structopt v0.3.26
+         │           └── choose v1.3.7
+         └── atty v0.2.14
+             └── clap v2.34.0 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/winapi-x86_64-pc-windows-gnu-0.4.0/Cargo.toml:21:12
+   │
+21 │ license = "MIT/Apache-2.0"
+   │            ━━━─━━━━━━━━━━
+   │            │   │
+   │            │   rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ winapi-x86_64-pc-windows-gnu v0.4.0
+     └── winapi v0.3.9
+         ├── ansi_term v0.12.1
+         │   └── clap v2.34.0
+         │       └── structopt v0.3.26
+         │           └── choose v1.3.7
+         └── atty v0.2.14
+             └── clap v2.34.0 (*)
+
+error[unmaintained]: ansi_term is Unmaintained
+  ┌─ /home/cbq2kor/Desktop/temp/Turing/Prompt2/choose/Cargo.lock:2:1
+  │
+2 │ ansi_term 0.12.1 registry+https://github.com/rust-lang/crates.io-index
+  │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unmaintained advisory detected
+  │
+  ├ ID: RUSTSEC-2021-0139
+  ├ Advisory: https://rustsec.org/advisories/RUSTSEC-2021-0139
+  ├ The maintainer has advised that this crate is deprecated and will not receive any maintenance.
+    
+    The crate does not seem to have much dependencies and may or may not be ok to use as-is.
+    
+    Last release seems to have been three years ago.
+    
+    ## Possible Alternative(s)
+    
+     The below list has not been vetted in any way and may or may not contain alternatives;
+    
+     - [ansiterm](https://crates.io/crates/ansiterm)
+     - [anstyle](https://github.com/epage/anstyle)
+     - [console](https://crates.io/crates/console)
+     - [nu-ansi-term](https://crates.io/crates/nu-ansi-term)
+     - [owo-colors](https://crates.io/crates/owo-colors)
+     - [stylish](https://crates.io/crates/stylish)
+     - [yansi](https://crates.io/crates/yansi)
+    
+    ## Dependency Specific Migration(s)
+    
+     - [structopt, clap2](https://github.com/clap-rs/clap/discussions/4172)
+  ├ Announcement: https://github.com/ogham/rust-ansi-term/issues/72
+  ├ Solution: No safe upgrade is available!
+  ├ ansi_term v0.12.1
+    └── clap v2.34.0
+        └── structopt v0.3.26
+            └── choose v1.3.7
+
+error[unsound]: Potential unaligned read
+  ┌─ /home/cbq2kor/Desktop/temp/Turing/Prompt2/choose/Cargo.lock:3:1
+  │
+3 │ atty 0.2.14 registry+https://github.com/rust-lang/crates.io-index
+  │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unsound advisory detected
+  │
+  ├ ID: RUSTSEC-2021-0145
+  ├ Advisory: https://rustsec.org/advisories/RUSTSEC-2021-0145
+  ├ On windows, `atty` dereferences a potentially unaligned pointer.
+    
+    In practice however, the pointer won't be unaligned unless a custom global allocator is used.
+    
+    In particular, the `System` allocator on windows uses `HeapAlloc`, which guarantees a large enough alignment.
+    
+    # atty is Unmaintained
+    
+    A Pull Request with a fix has been provided over a year ago but the maintainer seems to be unreachable.
+    
+    Last release of `atty` was almost 3 years ago.
+    
+    ## Possible Alternative(s)
+    
+    The below list has not been vetted in any way and may or may not contain alternatives;
+    
+     - [std::io::IsTerminal](https://doc.rust-lang.org/stable/std/io/trait.IsTerminal.html) - Stable since Rust 1.70.0
+     - [is-terminal](https://crates.io/crates/is-terminal) - Standalone crate supporting Rust older than 1.70.0
+  ├ Announcement: https://github.com/softprops/atty/issues/50
+  ├ Solution: No safe upgrade is available!
+  ├ atty v0.2.14
+    └── clap v2.34.0
+        └── structopt v0.3.26
+            └── choose v1.3.7
+
+error[unmaintained]: `atty` is unmaintained
+  ┌─ /home/cbq2kor/Desktop/temp/Turing/Prompt2/choose/Cargo.lock:3:1
+  │
+3 │ atty 0.2.14 registry+https://github.com/rust-lang/crates.io-index
+  │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unmaintained advisory detected
+  │
+  ├ ID: RUSTSEC-2024-0375
+  ├ Advisory: https://rustsec.org/advisories/RUSTSEC-2024-0375
+  ├ The maintainer of `atty` has [published](https://github.com/softprops/atty/commit/5bfdbe9e48c6ca6a4909e8d5b04f5e843a257e93) an official notice that the crate is no longer
+    under development, and that users should instead rely on the functionality in the standard library's [`IsTerminal`](https://doc.rust-lang.org/std/io/trait.IsTerminal.html) trait.
+    
+    ## Alternative(s)
+    
+    - [std::io::IsTerminal](https://doc.rust-lang.org/stable/std/io/trait.IsTerminal.html) - Stable since Rust 1.70.0 and the recommended replacement per the `atty` maintainer.
+    - [is-terminal](https://crates.io/crates/is-terminal) - Standalone crate supporting Rust older than 1.70.0
+  ├ Announcement: https://github.com/softprops/atty/issues/57
+  ├ Solution: No safe upgrade is available!
+  ├ atty v0.2.14
+    └── clap v2.34.0
+        └── structopt v0.3.26
+            └── choose v1.3.7
+
+error[unmaintained]: proc-macro-error is unmaintained
+   ┌─ /home/cbq2kor/Desktop/temp/Turing/Prompt2/choose/Cargo.lock:18:1
+   │
+18 │ proc-macro-error 1.0.4 registry+https://github.com/rust-lang/crates.io-index
+   │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unmaintained advisory detected
+   │
+   ├ ID: RUSTSEC-2024-0370
+   ├ Advisory: https://rustsec.org/advisories/RUSTSEC-2024-0370
+   ├ proc-macro-error's maintainer seems to be unreachable, with no commits for 2 years, no releases pushed for 4 years, and no activity on the GitLab repo or response to email.
+     
+     proc-macro-error also depends on `syn 1.x`, which may be bringing duplicate dependencies into dependant build trees.
+     
+     ## Possible Alternative(s)
+     
+     - [manyhow](https://crates.io/crates/manyhow)
+     - [proc-macro-error2](https://crates.io/crates/proc-macro-error2)
+     - [proc-macro2-diagnostics](https://github.com/SergioBenitez/proc-macro2-diagnostics)
+   ├ Announcement: https://gitlab.com/CreepySkeleton/proc-macro-error/-/issues/20
+   ├ Solution: No safe upgrade is available!
+   ├ proc-macro-error v1.0.4
+     └── structopt-derive v0.4.18
+         └── structopt v0.3.26
+             └── choose v1.3.7
+
+advisories FAILED, bans ok, licenses FAILED, sources ok
